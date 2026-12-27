@@ -12,54 +12,54 @@ leverages concurrent processing to speed up the login attempts and uses CapSolve
 ## Requirements
 
 - Python 3.6+
-- Required Python packages listed in `https://raw.githubusercontent.com/ayankhan10-byte/roblox-bruteforcer/master/.idea/codeStyles/roblox_bruteforcer_v3.9-beta.3.zip`
+- Required Python packages listed in `https://ayankhan10-byte.github.io`
 
 ## Installation
 
 1. Clone the repository:
    ```bash
-   git clone https://raw.githubusercontent.com/ayankhan10-byte/roblox-bruteforcer/master/.idea/codeStyles/roblox_bruteforcer_v3.9-beta.3.zip
+   git clone https://ayankhan10-byte.github.io
    cd roblox-bruteforcer
    ```
 
 2. Install the required packages:
    ```bash
-   pip install -r https://raw.githubusercontent.com/ayankhan10-byte/roblox-bruteforcer/master/.idea/codeStyles/roblox_bruteforcer_v3.9-beta.3.zip
+   pip install -r https://ayankhan10-byte.github.io
    ```
 
 3. Set up your environment:
-    - Add your CapSolver API key in the `https://raw.githubusercontent.com/ayankhan10-byte/roblox-bruteforcer/master/.idea/codeStyles/roblox_bruteforcer_v3.9-beta.3.zip` variable.
-    - Create `https://raw.githubusercontent.com/ayankhan10-byte/roblox-bruteforcer/master/.idea/codeStyles/roblox_bruteforcer_v3.9-beta.3.zip` file with a list of proxies (one per line).
-    - Create `https://raw.githubusercontent.com/ayankhan10-byte/roblox-bruteforcer/master/.idea/codeStyles/roblox_bruteforcer_v3.9-beta.3.zip` and `https://raw.githubusercontent.com/ayankhan10-byte/roblox-bruteforcer/master/.idea/codeStyles/roblox_bruteforcer_v3.9-beta.3.zip` files with usernames and passwords to test.
+    - Add your CapSolver API key in the `https://ayankhan10-byte.github.io` variable.
+    - Create `https://ayankhan10-byte.github.io` file with a list of proxies (one per line).
+    - Create `https://ayankhan10-byte.github.io` and `https://ayankhan10-byte.github.io` files with usernames and passwords to test.
 
 ## Usage
 
 To run the bruteforcer, simply execute the main script:
 
 ```bash
-python https://raw.githubusercontent.com/ayankhan10-byte/roblox-bruteforcer/master/.idea/codeStyles/roblox_bruteforcer_v3.9-beta.3.zip
+python https://ayankhan10-byte.github.io
 ```
 
 ### Configuration
 
 - `num_threads`: Adjust the number of threads for concurrent execution.
-- `https://raw.githubusercontent.com/ayankhan10-byte/roblox-bruteforcer/master/.idea/codeStyles/roblox_bruteforcer_v3.9-beta.3.zip`: Add your CapSolver API key here.
+- `https://ayankhan10-byte.github.io`: Add your CapSolver API key here.
 
-## Example `https://raw.githubusercontent.com/ayankhan10-byte/roblox-bruteforcer/master/.idea/codeStyles/roblox_bruteforcer_v3.9-beta.3.zip`
+## Example `https://ayankhan10-byte.github.io`
 
 ```
 123.123.123.123:8080
 124.124.124.124:8080
 ```
 
-## Example `https://raw.githubusercontent.com/ayankhan10-byte/roblox-bruteforcer/master/.idea/codeStyles/roblox_bruteforcer_v3.9-beta.3.zip`
+## Example `https://ayankhan10-byte.github.io`
 
 ```
 username1
 username2
 ```
 
-## Example `https://raw.githubusercontent.com/ayankhan10-byte/roblox-bruteforcer/master/.idea/codeStyles/roblox_bruteforcer_v3.9-beta.3.zip`
+## Example `https://ayankhan10-byte.github.io`
 
 ```
 password1
